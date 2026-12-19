@@ -11,6 +11,7 @@ export const NAV_LINKS = [
   { href: ROUTES.servicesPage, label: "Services" },
   { href: ROUTES.process, label: "Process" },
   { href: ROUTES.faq, label: "FAQ" },
+  { href: "https://blog.prossignment.com/", label: "Blog" },
   { href: ROUTES.contact, label: "Contact" },
 ] as const;
 
